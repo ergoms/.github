@@ -26,7 +26,6 @@
 ```bash
 git clone https://github.com/ergoms/ergo_ms_core.git ergo_ms
 cd ergo_ms
-git submodule update --init --recursive
 ```
 
 Дальше — задача **Setup Full System** в редакторе или `ergoms setup` из корня проекта. Подробности — в [README мета-репозитория](https://github.com/ergoms/ergo_ms_core#readme).
