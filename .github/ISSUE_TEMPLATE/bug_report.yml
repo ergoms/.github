@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Опишите проблему так, чтобы её можно было воспроизвести. Уязвимости — только по [SECURITY.md](https://github.com/ergoms/.github/blob/main/SECURITY.md).
+        Опишите проблему так, чтобы её можно было воспроизвести. Уязвимости — только по [SECURITY.md](https://github.com/ergoms/.github/blob/dev/SECURITY.md).
   - type: dropdown
     id: area
     attributes:

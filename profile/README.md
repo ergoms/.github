@@ -33,7 +33,7 @@ git submodule update --init --recursive
 
 ## Сообщество
 
-- [Как участвовать](https://github.com/ergoms/.github/blob/main/CONTRIBUTING.md)
-- [Безопасность](https://github.com/ergoms/.github/blob/main/SECURITY.md)
-- [Поддержка](https://github.com/ergoms/.github/blob/main/SUPPORT.md)
-- [Нормы общения](https://github.com/ergoms/.github/blob/main/CODE_OF_CONDUCT.md)
+- [Как участвовать](https://github.com/ergoms/.github/blob/dev/CONTRIBUTING.md)
+- [Безопасность](https://github.com/ergoms/.github/blob/dev/SECURITY.md)
+- [Поддержка](https://github.com/ergoms/.github/blob/dev/SUPPORT.md)
+- [Нормы общения](https://github.com/ergoms/.github/blob/dev/CODE_OF_CONDUCT.md)
