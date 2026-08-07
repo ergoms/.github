@@ -1,0 +1,49 @@
+name: Предложение
+description: Идея или улучшение для ERGO MS
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Опишите задачу и контекст. Если это уже есть в документации — сошлитесь на раздел.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Область
+      options:
+        - Ядро (API / клиент / media_api / deployment)
+        - Модуль
+        - DX / ergoms / документация
+        - Безопасность / наблюдаемость
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу решаем
+      description: Что сейчас неудобно или невозможно
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Предлагаемое решение
+      description: Как это могло бы выглядеть для пользователя или разработчика модуля
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы
+      description: Что уже пробовали или рассматривали
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Дополнительный контекст
+      description: Ссылки на issues, контракты ModuleBridge, скриншоты (без секретов)
+    validations:
+      required: false

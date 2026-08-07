@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Документация и быстрый старт
+    url: https://github.com/ergoms/ergo_ms_core#readme
+    about: README мета-репозитория и оглавление .docs/
+  - name: Сообщить об уязвимости
+    url: https://github.com/ergoms/.github/blob/main/SECURITY.md
+    about: Не создавайте публичный issue с деталями уязвимости
+  - name: Вопросы по участию
+    url: https://github.com/ergoms/.github/blob/main/CONTRIBUTING.md
+    about: Как готовить изменения и куда их направлять
